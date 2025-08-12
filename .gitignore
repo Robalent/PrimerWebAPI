@@ -1,0 +1,13 @@
+# Carpetas y archivos temporales de Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Archivos temporales y logs
+*.log
+*.tmp
+*.temp
